@@ -1,0 +1,19 @@
+{
+  "version": "0.7.20",
+  "notes": "- New installer with install location, desktop shortcut and start on sign-in\n- Automatic updates for Windows and Mac\n- Software Update window with release notes\n- Redesigned sign-in and sign-up",
+  "pub_date": "2026-12-07T17:27:17.982Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa0N5TnFsWGZZM09OSElQWnkycUtmWmxXWlhTVysraDhMd0xySjljKzdTN2d6b1VWQmlTK2UvZjdOcGhxd2ZCL3RXa0Zhc1JIT3VXa1BtMGZVZFhhRTZ2ZVRHUWZnc3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5OTE0CWZpbGU6U2FsZXNGbG93XzAuNy4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjIwCmlZZmwzUENHN1d3VXR4dlRwUk5TV0QvTXVGUDFlN3Vqd0R1WU5OeXZjQnFBQ3orRitSQzd5YUd3UUZ0K1R4MHlyUnQ1VTFBVCt3V2NNZGM0QU5XckFnPT0K",
+      "url": "https://github.com/Daboor-14/salesflow/releases/download/desktop-v0.7.20/SalesFlow_0.7.20_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa0N5TnFsWGZZM0JpbG1yUUljOTlIWU1HcGE3aUUzcEtNQUdRczRGSlZPY1ZsLzI1RkRuSldIQXRzbm9iRDJBRytGVHpmRlNidFY0V2pWTHM4OU1teVRxTzZVZEVGbkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYzNTM3CWZpbGU6U2FsZXNGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjAKNE9oSTZNMlRWVnI1ZG13TFVUSDVXUWQ5Ujc1amk0enBBdytSTE41QzAwTkZhbS9hUWFaYkdtWnRQR2JDalBMMnpvbUhPUkNOL1BDRllyZ0p0TFFKQ1E9PQo=",
+      "url": "https://github.com/Daboor-14/salesflow/releases/download/desktop-v0.7.20/SalesFlow_0.7.20_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa0N5TnFsWGZZM0JpbG1yUUljOTlIWU1HcGE3aUUzcEtNQUdRczRGSlZPY1ZsLzI1RkRuSldIQXRzbm9iRDJBRytGVHpmRlNidFY0V2pWTHM4OU1teVRxTzZVZEVGbkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYzNTM3CWZpbGU6U2FsZXNGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjAKNE9oSTZNMlRWVnI1ZG13TFVUSDVXUWQ5Ujc1amk0enBBdytSTE41QzAwTkZhbS9hUWFaYkdtWnRQR2JDalBMMnpvbUhPUkNOL1BDRllyZ0p0TFFKQ1E9PQo=",
+      "url": "https://github.com/Daboor-14/salesflow/releases/download/desktop-v0.7.20/SalesFlow_0.7.20_universal.app.tar.gz"
+    }
+  }
+}
